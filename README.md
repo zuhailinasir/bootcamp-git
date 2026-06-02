@@ -1,2 +1,2 @@
 # taip: # Bootcamp Git Project
-# taip: Sesi Git 1
+# taip: Sesi Git 1## Diubah dari laptop
